@@ -1,1 +1,15 @@
-Welcome to the TicketSystem wiki!
+# Welcome to the TicketSystem wiki!
+
+> Run src\TicketSystem.java to start program
+
+## ADMIN
+
+Username: admin
+
+Password: admin1234
+
+## USER (Test Account)
+
+Username: test
+
+Password: 123
